@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Corentin Steppe</title>
+  <meta name="description" content="Contactez Corentin Steppe, graphiste et web designer. Discutons de votre projet d'identité visuelle ou de site web." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <div class="grain"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Navigation -->
+  <header class="nav is-stuck" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__brand" data-cursor>
+        <span class="mark"></span>
+        <span>Corentin Steppe<small>Graphiste · Web Designer</small></span>
+      </a>
+      <nav class="nav__links">
+        <a href="graphisme.html">Graphisme</a>
+        <a href="web-design.html">Web Design</a>
+        <a href="index.html#about">À propos</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="index.html" class="nav__cta" data-cursor>← Accueil</a>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="graphisme.html">Graphisme</a>
+    <a href="web-design.html">Web Design</a>
+    <a href="index.html#about">À propos</a>
+    <a href="index.html">Accueil</a>
+    <div class="mobile-menu__foot">
+      <a href="mailto:Corentin.steppe59@gmail.com">Corentin.steppe59@gmail.com</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__kicker" data-reveal>Contact</div>
+      <h1 class="page-hero__title">
+        <span data-reveal style="display:block">Parlons de</span>
+        <span data-reveal style="display:block">votre projet</span>
+      </h1>
+      <p class="page-hero__sub" data-reveal>
+        Une identité à créer, un site à concevoir, un projet en tête ?
+        Écrivez-moi — je réponds rapidement.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact body -->
+  <section class="section" style="padding-top:clamp(2rem,4vw,3rem)">
+    <div class="container">
+      <div class="contact__grid">
+
+        <!-- Form -->
+        <form class="contact__form" id="contactForm" action="https://api.web3forms.com/submit" method="POST" data-reveal>
+          <input type="hidden" name="access_key" value="a52b35bd-9e2d-4bdb-b8e7-3bbdf7a97dae">
+          <input type="hidden" name="from_name" value="Portfolio Corentin Steppe">
+          <input type="checkbox" name="botcheck" tabindex="-1" style="display:none" aria-hidden="true">
+          <div class="field">
+            <label for="name">Nom complet</label>
+            <input type="text" id="name" name="name" placeholder="Votre nom" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="vous@email.com" required />
+          </div>
+          <div class="field">
+            <label for="subject">Sujet</label>
+            <select id="subject" name="subject">
+              <option>Création d'identité visuelle</option>
+              <option>Site web (WordPress / Elementor)</option>
+              <option>Support print / affiche</option>
+              <option>Collaboration</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Décrivez votre projet en quelques lignes…" required></textarea>
+          </div>
+          <button type="submit" class="btn" data-cursor>Envoyer le message <span class="arrow">→</span></button>
+          <p class="form-note" id="formNote">
+            Votre message est envoyé directement à Corentin.steppe59@gmail.com.
+          </p>
+        </form>
+
+        <!-- Info -->
+        <aside class="contact__info" data-reveal>
+          <div class="info-block">
+            <span class="avail-badge"><span class="dot"></span> Ouvert aux nouveaux projets</span>
+          </div>
+          <div class="info-block">
+            <h4>Email</h4>
+            <a href="mailto:Corentin.steppe59@gmail.com" data-cursor>Corentin.steppe59@gmail.com</a>
+          </div>
+          <div class="info-block">
+            <h4>Localisation</h4>
+            <p>Tourcoing, France</p>
+          </div>
+          <div class="info-block">
+            <h4>Réseaux</h4>
+            <div class="socials">
+              <a href="#" target="_blank" rel="noopener" data-cursor>Behance</a>
+              <a href="#" target="_blank" rel="noopener" data-cursor>Instagram</a>
+              <a href="#" target="_blank" rel="noopener" data-cursor>LinkedIn</a>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <a href="mailto:Corentin.steppe59@gmail.com">Corentin.steppe59@gmail.com</a>
+          <p>Tourcoing, France</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <a href="graphisme.html">Graphisme</a>
+          <a href="web-design.html">Web Design</a>
+          <a href="index.html#about">À propos</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer__col">
+          <h4>Réseaux</h4>
+          <a href="#" target="_blank" rel="noopener">Behance</a>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <div class="footer__col">
+          <h4>Disponibilité</h4>
+          <p class="footer__avail"><span class="dot"></span> Ouvert aux projets</p>
+          <p>Graphiste &amp; Web Designer · OnWebDesign</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> Corentin Steppe — Tous droits réservés</span>
+        <a href="#" class="to-top" id="toTop" data-cursor>Haut de page ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

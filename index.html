@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corentin Steppe — Graphiste & Web Designer</title>
+  <meta name="description" content="Portfolio de Corentin Steppe, graphiste et web designer. Graphisme, identité visuelle et conception de sites web." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <div class="preloader__mark"></div>
+      <div class="preloader__count" id="count">0%</div>
+    </div>
+  </div>
+
+  <!-- Grain + cursor -->
+  <div class="grain"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__brand" data-cursor>
+        <span class="mark"></span>
+        <span>Corentin Steppe<small>Graphiste · Web Designer</small></span>
+      </a>
+      <nav class="nav__links">
+        <a href="graphisme.html">Graphisme</a>
+        <a href="web-design.html">Web Design</a>
+        <a href="#about">À propos</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="nav__cta" data-cursor>Travaillons ensemble</a>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="graphisme.html">Graphisme</a>
+    <a href="web-design.html">Web Design</a>
+    <a href="#about">À propos</a>
+    <a href="contact.html">Contact</a>
+    <div class="mobile-menu__foot">
+      <a href="mailto:Corentin.steppe59@gmail.com">Corentin.steppe59@gmail.com</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__watermark" id="watermark"></div>
+    <div class="container">
+      <div class="hero__kicker" data-reveal>
+        <span class="dot"></span> Portfolio — Édition 2026
+      </div>
+      <h1 class="hero__title">
+        <span class="outline" data-reveal>Corentin</span>
+        <span class="solid" data-reveal>Steppe</span>
+      </h1>
+      <p class="hero__roles" data-reveal>
+        <span class="lead">Je suis</span>
+        <span class="rotator"><span class="rotator__word" id="rotWord">Graphiste</span></span>
+      </p>
+      <div class="hero__meta">
+        <p class="hero__intro" data-reveal>
+          Graphiste &amp; web designer. Je conçois des identités visuelles,
+          des supports graphiques et des sites web qui ont du caractère —
+          du concept à la mise en ligne.
+        </p>
+        <div class="hero__facts" data-reveal>
+          <div class="hero__fact">
+            <div class="label">Basé à</div>
+            <div class="val">Tourcoing, FR</div>
+          </div>
+          <div class="hero__fact">
+            <div class="label">Statut</div>
+            <div class="val">En poste · OnWebDesign</div>
+          </div>
+          <div class="hero__fact">
+            <div class="label">Focus</div>
+            <div class="val">Brand · Web</div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-cue"><span class="bar"></span> Scroll</div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>Identité visuelle</span><span>Web Design</span><span>Direction artistique</span><span>Print &amp; Édition</span><span>UI / UX</span>
+      <span>Identité visuelle</span><span>Web Design</span><span>Direction artistique</span><span>Print &amp; Édition</span><span>UI / UX</span>
+    </div>
+  </div>
+
+  <!-- Derniers travaux -->
+  <section class="section" id="work">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-index" data-reveal>01 — Sélection</div>
+          <h2 class="section-title" data-reveal>Derniers<br>travaux</h2>
+        </div>
+        <p data-reveal style="max-width:34ch;color:var(--muted)">
+          Un aperçu rapide de mes réalisations récentes, sans tout parcourir.
+        </p>
+      </div>
+
+      <div class="work__grid">
+        <article class="project" data-reveal data-cursor
+          data-folder="assets/img/graphisme/p05"
+          data-imgs="cover.jpg,01.jpg,02.jpg,03.jpg,04.jpg,05.jpg"
+          data-title="Magazine Typographique"
+          data-cat="Édition · Typographie"
+          data-desc="Magazine typographique expérimental en hommage à David Carson et au magazine Ray Gun. Mise en page libre, instinctive et radicale, où l'émotion et l'impact visuel priment sur la lisibilité."
+          data-tags="Mise en page,Typographie,Print">
+          <div class="project__thumb">
+            <span class="project__num">01</span>
+            <img class="project__img" src="assets/img/graphisme/p05/cover.jpg" alt="Magazine Typographique" loading="lazy">
+            <div class="project__hover"><span>Voir le projet ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Magazine Typographique</h3>
+            <span class="project__cat">Édition · Typographie</span>
+          </div>
+        </article>
+
+        <article class="project" data-reveal data-cursor
+          data-folder="assets/img/graphisme/p08"
+          data-imgs="cover.jpg,site.jpg,01.png,02.jpg,03.jpg,04.jpg,05.png,06.png"
+          data-title="ARA Massoterapia"
+          data-cat="Identité visuelle · Print"
+          data-desc="Identité visuelle complète et déclinaisons print pour un studio de bien-être et de massothérapie : logotype, charte graphique, flyer, carte de visite, carte cadeau, fiche de prix et vitrophanie."
+          data-tags="Branding,Charte,Print" data-web="https://ara-massoterapia.com" data-weblabel="Voir le site">
+          <div class="project__thumb">
+            <span class="project__num">02</span>
+            <span class="project__web-tag">Site web</span>
+            <img class="project__img" src="assets/img/graphisme/p08/cover.jpg" alt="ARA Massoterapia" loading="lazy">
+            <div class="project__hover"><span>Voir le projet ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">ARA Massoterapia</h3>
+            <span class="project__cat">Identité visuelle · Print</span>
+          </div>
+        </article>
+
+        <article class="project" data-reveal data-cursor
+          data-folder="assets/img/graphisme/p10"
+          data-imgs="cover.jpg,site.jpg,01.png,02.jpg,03.jpg,04.jpg,05.png"
+          data-title="Last Cobble"
+          data-cat="Identité visuelle · Print"
+          data-desc="Identité d'une marque de séjours cyclistes haut de gamme inspirée des classiques du Nord (Paris-Roubaix, Tour des Flandres). Logotype aux pavés stylisés, charte graphique et livrables : bannières, carte de visite et pictogrammes réseaux."
+          data-tags="Branding,Charte,Print" data-web="https://lastcobble.com" data-weblabel="Voir le site">
+          <div class="project__thumb">
+            <span class="project__num">03</span>
+            <span class="project__web-tag">Site web</span>
+            <img class="project__img" src="assets/img/graphisme/p10/cover.jpg" alt="Last Cobble" loading="lazy">
+            <div class="project__hover"><span>Voir le projet ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Last Cobble</h3>
+            <span class="project__cat">Identité visuelle · Print</span>
+          </div>
+        </article>
+
+        <article class="project" data-reveal data-cursor
+          data-folder="assets/img/graphisme/p01"
+          data-imgs="video.mp4,cover.jpg,01.jpg,02.jpg,03.jpg"
+          data-title="Amusez-vous bien"
+          data-cat="Scénographie · Exposition"
+          data-desc="Conception d'une salle d'exposition dédiée à l'art naïf pour le musée La Piscine. Un parcours coloré, joyeux et accessible inspiré de Rousseau, Séraphine de Senlis et Grandma Moses : couleurs vives, formes simples et scénographie immersive. La vidéo présente la visite 3D de l'espace."
+          data-tags="Scénographie,Direction artistique,3D">
+          <div class="project__thumb">
+            <span class="project__num">04</span>
+            <img class="project__img" src="assets/img/graphisme/p01/cover.jpg" alt="Amusez-vous bien" loading="lazy">
+            <div class="project__hover"><span>Voir le projet ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Amusez-vous bien</h3>
+            <span class="project__cat">Scénographie · Exposition</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catégories -->
+  <section class="section cats">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-index" data-reveal>02 — Mon travail</div>
+          <h2 class="section-title" data-reveal>Deux<br>disciplines</h2>
+        </div>
+        <p data-reveal style="max-width:34ch;color:var(--muted)">
+          Mon univers se partage entre la création graphique et la conception web.
+        </p>
+      </div>
+
+      <div class="cats__grid">
+        <a href="graphisme.html" class="cat cat--graph" data-reveal data-cursor>
+          <div class="cat__mark"></div>
+          <div class="cat__top">
+            <span class="cat__num">01</span>
+            <span class="cat__go">Voir le travail <span class="arrow">→</span></span>
+          </div>
+          <div class="cat__body">
+            <h3 class="cat__title">Graphisme</h3>
+            <p class="cat__desc">Identité visuelle, logos, supports de communication &amp; print.</p>
+            <ul class="cat__list">
+              <li>Identité &amp; branding</li>
+              <li>Print &amp; édition</li>
+              <li>Direction artistique</li>
+            </ul>
+          </div>
+        </a>
+
+        <a href="web-design.html" class="cat cat--web" data-reveal data-cursor>
+          <div class="cat__mark"></div>
+          <div class="cat__top">
+            <span class="cat__num">02</span>
+            <span class="cat__go">Voir les sites <span class="arrow">→</span></span>
+          </div>
+          <div class="cat__body">
+            <h3 class="cat__title">Web Design</h3>
+            <p class="cat__desc">Sites vitrine &amp; e-commerce sur WordPress / Elementor, UX &amp; SEO.</p>
+            <ul class="cat__list">
+              <li>Sites vitrine &amp; e-commerce</li>
+              <li>UI / UX design</li>
+              <li>Intégration &amp; SEO</li>
+            </ul>
+          </div>
+        </a>
+      </div>
+
+      <div class="tools" data-reveal>
+        <span class="tools__label">Outils</span>
+        <span class="tool-chip" data-cursor>Photoshop</span>
+        <span class="tool-chip" data-cursor>Illustrator</span>
+        <span class="tool-chip" data-cursor>InDesign</span>
+        <span class="tool-chip" data-cursor>Premiere Pro</span>
+        <span class="tool-chip" data-cursor>WordPress</span>
+        <span class="tool-chip" data-cursor>Elementor</span>
+        <span class="tool-chip" data-cursor>SketchUp</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-index" data-reveal>03 — À propos</div>
+      </div>
+      <div class="about__main">
+        <div class="about__text">
+          <h2 class="about__lead" data-reveal>
+            Créatif &amp; polyvalent, je transforme une idée en <em>identité forte</em>.
+          </h2>
+          <div class="about__bio">
+            <p data-reveal>
+              Étudiant en DN MADe Métiers d'Art &amp; du Design (mention Graphisme),
+              je suis graphiste et web designer, actuellement en alternance chez OnWebDesign.
+            </p>
+            <p data-reveal>
+              Je maîtrise la conception de supports visuels et d'identités graphiques,
+              ainsi que la création de sites web (WordPress, Elementor, rédaction SEO).
+              Du logo à la mise en ligne, je gère le projet de bout en bout.
+            </p>
+            <p data-reveal>
+              Mon approche : un design soigné, lisible et vivant, au service du message.
+            </p>
+          </div>
+        </div>
+        <div class="about__portrait" data-reveal>
+          <span class="mark"></span>
+          <small>Ton portrait ici</small>
+        </div>
+      </div>
+
+      <div class="timeline-wrap">
+        <div class="timeline" data-reveal>
+          <h3>Expériences</h3>
+          <div class="tl-item">
+            <div class="tl-date">Déc. 2024 — Juin 2027 · Lille</div>
+            <div class="tl-role">Web Designer <span style="font-weight:400;color:rgba(236,227,208,.55)">(en cours)</span></div>
+            <div class="tl-org">OnWebDesign — sites vitrine &amp; e-commerce, SEO, identité visuelle, intégration d'outils d'IA, gestion client</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">Mars — Avril 2024 · Tourcoing</div>
+            <div class="tl-role">Graphiste <span style="font-weight:400;color:rgba(236,227,208,.55)">(stage)</span></div>
+            <div class="tl-org">EuraMaterials — communication, réseaux sociaux, newsletters, événementiel</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">Juin 2023 · Armentières</div>
+            <div class="tl-role">Graphiste <span style="font-weight:400;color:rgba(236,227,208,.55)">(stage)</span></div>
+            <div class="tl-org">Mairie d'Armentières — affiches &amp; supports événementiels</div>
+          </div>
+        </div>
+
+        <div class="timeline" data-reveal>
+          <h3>Formations</h3>
+          <div class="tl-item">
+            <div class="tl-date">2024 — 2027 · Bailleul</div>
+            <div class="tl-role">DN MADe Métiers d'Art &amp; du Design</div>
+            <div class="tl-org">Don Bosco — mention Graphisme</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">2021 — 2024 · Bailleul</div>
+            <div class="tl-role">Bac Pro Communication Visuelle</div>
+            <div class="tl-org">Sainte-Marie — option Plurimédia</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">2018 — 2021 · Armentières</div>
+            <div class="tl-role">Bac Pro Systèmes Numériques</div>
+            <div class="tl-org">Gustave Eiffel — réseaux &amp; systèmes communicants</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container">
+      <div class="cta__small" data-reveal>Un projet en tête ?</div>
+      <h2 class="cta__title" data-reveal>Travaillons<br>ensemble</h2>
+      <a href="contact.html" class="btn" data-reveal data-cursor>Me contacter <span class="arrow">→</span></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <a href="mailto:Corentin.steppe59@gmail.com">Corentin.steppe59@gmail.com</a>
+          <p>Tourcoing, France</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <a href="graphisme.html">Graphisme</a>
+          <a href="web-design.html">Web Design</a>
+          <a href="#about">À propos</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer__col">
+          <h4>Réseaux</h4>
+          <a href="#" target="_blank" rel="noopener">Behance</a>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <div class="footer__col">
+          <h4>Disponibilité</h4>
+          <p class="footer__avail"><span class="dot"></span> Ouvert aux projets</p>
+          <p>Graphiste &amp; Web Designer · OnWebDesign</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> Corentin Steppe — Tous droits réservés</span>
+        <a href="#" class="to-top" id="toTop" data-cursor>Haut de page ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb__close" id="lbClose" aria-label="Fermer">✕</button>
+    <div class="lb__stage">
+      <button class="lb__nav lb__prev" id="lbPrev" aria-label="Précédent">‹</button>
+      <img class="lb__img" id="lbImg" alt="">
+      <video class="lb__img" id="lbVideo" controls playsinline style="display:none"></video>
+      <button class="lb__nav lb__next" id="lbNext" aria-label="Suivant">›</button>
+    </div>
+    <aside class="lb__panel">
+      <div class="lb__count" id="lbCount"></div>
+      <h3 class="lb__title" id="lbTitle"></h3>
+      <div class="lb__cat" id="lbCat"></div>
+      <p class="lb__desc" id="lbDesc"></p>
+      <div class="lb__tags" id="lbTags"></div>
+      <a class="lb__web" id="lbWeb" target="_blank" rel="noopener" hidden></a>
+      <div class="lb__thumbs" id="lbThumbs"></div>
+    </aside>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

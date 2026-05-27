@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Design — Corentin Steppe</title>
+  <meta name="description" content="Les sites web conçus et développés par Corentin Steppe : vitrines et e-commerce sur WordPress / Elementor." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <div class="grain"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <header class="nav is-stuck" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__brand" data-cursor>
+        <span class="mark"></span>
+        <span>Corentin Steppe<small>Graphiste · Web Designer</small></span>
+      </a>
+      <nav class="nav__links">
+        <a href="graphisme.html">Graphisme</a>
+        <a href="web-design.html">Web Design</a>
+        <a href="index.html#about">À propos</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="nav__cta" data-cursor>Travaillons ensemble</a>
+      <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="graphisme.html">Graphisme</a>
+    <a href="web-design.html">Web Design</a>
+    <a href="index.html#about">À propos</a>
+    <a href="contact.html">Contact</a>
+    <div class="mobile-menu__foot">
+      <a href="mailto:Corentin.steppe59@gmail.com">Corentin.steppe59@gmail.com</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__kicker" data-reveal>02 — Web Design</div>
+      <h1 class="page-hero__title">
+        <span data-reveal style="display:block">Sites</span>
+        <span data-reveal style="display:block">web</span>
+      </h1>
+      <p class="page-hero__sub" data-reveal>
+        Une sélection des sites que j'ai conçus et développés —
+        vitrines &amp; e-commerce sur WordPress / Elementor. Clique pour visiter le site en ligne.
+      </p>
+    </div>
+  </section>
+
+  <!-- Liste des sites -->
+  <section class="section" style="padding-top:clamp(1rem,3vw,2rem)">
+    <div class="container">
+      <div class="work__grid">
+
+        <a class="project" id="site-lastcobble" href="https://lastcobble.com" target="_blank" rel="noopener" data-reveal data-cursor>
+          <div class="project__thumb">
+            <span class="project__num">01</span>
+            <img class="project__img" style="object-position:top" src="assets/img/web/lastcobble.jpg" alt="Last Cobble" loading="lazy">
+            <div class="project__hover"><span>Visiter le site ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Last Cobble</h3>
+            <span class="project__cat">Séjours cyclisme</span>
+          </div>
+        </a>
+
+        <a class="project" id="site-deltafinance" href="https://www.deltafinance.ch" target="_blank" rel="noopener" data-reveal data-cursor>
+          <div class="project__thumb">
+            <span class="project__num">02</span>
+            <img class="project__img" style="object-position:top" src="assets/img/web/deltafinance.jpg" alt="Delta Finance" loading="lazy">
+            <div class="project__hover"><span>Visiter le site ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Delta Finance</h3>
+            <span class="project__cat">Family office · Genève</span>
+          </div>
+        </a>
+
+        <a class="project" id="site-immogen" href="https://immogen.fr" target="_blank" rel="noopener" data-reveal data-cursor>
+          <div class="project__thumb">
+            <span class="project__num">03</span>
+            <img class="project__img" style="object-position:top" src="assets/img/web/immogen.jpg" alt="Immogen" loading="lazy">
+            <div class="project__hover"><span>Visiter le site ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Immogen</h3>
+            <span class="project__cat">Immobilier</span>
+          </div>
+        </a>
+
+        <a class="project" id="site-notaires-rocbaron" href="https://notaires-rocbaron.fr" target="_blank" rel="noopener" data-reveal data-cursor>
+          <div class="project__thumb">
+            <span class="project__num">04</span>
+            <img class="project__img" style="object-position:top" src="assets/img/web/notaires-rocbaron.jpg" alt="Notaires de Rocbaron" loading="lazy">
+            <div class="project__hover"><span>Visiter le site ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Notaires de Rocbaron</h3>
+            <span class="project__cat">Étude notariale</span>
+          </div>
+        </a>
+
+        <a class="project" id="site-ara" href="https://ara-massoterapia.com" target="_blank" rel="noopener" data-reveal data-cursor>
+          <div class="project__thumb">
+            <span class="project__num">05</span>
+            <img class="project__img" style="object-position:top" src="assets/img/web/ara.jpg" alt="ARA Massoterapia" loading="lazy">
+            <div class="project__hover"><span>Visiter le site ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">ARA Massoterapia</h3>
+            <span class="project__cat">Bien-être · Massothérapie</span>
+          </div>
+        </a>
+
+        <a class="project" id="site-papylles" href="https://papylles.fr/accueil-5/" target="_blank" rel="noopener" data-reveal data-cursor>
+          <div class="project__thumb">
+            <span class="project__num">06</span>
+            <img class="project__img" style="object-position:top" src="assets/img/web/papylles.jpg" alt="Papylles" loading="lazy">
+            <div class="project__hover"><span>Visiter le site ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Papylles</h3>
+            <span class="project__cat">E-commerce</span>
+          </div>
+        </a>
+
+        <a class="project" id="site-am-renovation" href="https://am-renovation-lille.fr" target="_blank" rel="noopener" data-reveal data-cursor>
+          <div class="project__thumb">
+            <span class="project__num">07</span>
+            <img class="project__img" style="object-position:top" src="assets/img/web/am-renovation.jpg" alt="AM Rénovation Lille" loading="lazy">
+            <div class="project__hover"><span>Visiter le site ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">AM Rénovation Lille</h3>
+            <span class="project__cat">Rénovation · BTP</span>
+          </div>
+        </a>
+
+        <a class="project" id="site-suivresalumiere" href="https://suivresalumiere.fr" target="_blank" rel="noopener" data-reveal data-cursor>
+          <div class="project__thumb">
+            <span class="project__num">08</span>
+            <img class="project__img" style="object-position:top" src="assets/img/web/suivresalumiere.jpg" alt="Suivre Sa Lumière" loading="lazy">
+            <div class="project__hover"><span>Visiter le site ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Suivre Sa Lumière</h3>
+            <span class="project__cat">Art-thérapie · Bien-être</span>
+          </div>
+        </a>
+
+        <a class="project" id="site-lacageauxfioles" href="https://lacageauxfioles.fr" target="_blank" rel="noopener" data-reveal data-cursor>
+          <div class="project__thumb">
+            <span class="project__num">09</span>
+            <img class="project__img" style="object-position:top" src="assets/img/web/lacageauxfioles.jpg" alt="La Cage aux Fioles" loading="lazy">
+            <div class="project__hover"><span>Visiter le site ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">La Cage aux Fioles</h3>
+            <span class="project__cat">Tatouage · Friperie</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container">
+      <div class="cta__small" data-reveal>Un site à créer ?</div>
+      <h2 class="cta__title" data-reveal>On en parle ?</h2>
+      <a href="contact.html" class="btn" data-reveal data-cursor>Me contacter <span class="arrow">→</span></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <a href="mailto:Corentin.steppe59@gmail.com">Corentin.steppe59@gmail.com</a>
+          <p>Tourcoing, France</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <a href="graphisme.html">Graphisme</a>
+          <a href="web-design.html">Web Design</a>
+          <a href="index.html#about">À propos</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer__col">
+          <h4>Réseaux</h4>
+          <a href="#" target="_blank" rel="noopener">Behance</a>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <div class="footer__col">
+          <h4>Disponibilité</h4>
+          <p class="footer__avail"><span class="dot"></span> Ouvert aux projets</p>
+          <p>Graphiste &amp; Web Designer · OnWebDesign</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> Corentin Steppe — Tous droits réservés</span>
+        <a href="#" class="to-top" id="toTop" data-cursor>Haut de page ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Graphisme — Corentin Steppe</title>
+  <meta name="description" content="Travail graphique de Corentin Steppe : identité visuelle, branding, édition, print et direction artistique." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <div class="grain"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <header class="nav is-stuck" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__brand" data-cursor>
+        <span class="mark"></span>
+        <span>Corentin Steppe<small>Graphiste · Web Designer</small></span>
+      </a>
+      <nav class="nav__links">
+        <a href="graphisme.html">Graphisme</a>
+        <a href="web-design.html">Web Design</a>
+        <a href="index.html#about">À propos</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="nav__cta" data-cursor>Travaillons ensemble</a>
+      <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="graphisme.html">Graphisme</a>
+    <a href="web-design.html">Web Design</a>
+    <a href="index.html#about">À propos</a>
+    <a href="contact.html">Contact</a>
+    <div class="mobile-menu__foot">
+      <a href="mailto:Corentin.steppe59@gmail.com">Corentin.steppe59@gmail.com</a>
+    </div>
+  </div>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__kicker" data-reveal>01 — Graphisme</div>
+      <h1 class="page-hero__title">
+        <span data-reveal style="display:block">Travail</span>
+        <span data-reveal style="display:block">graphique</span>
+      </h1>
+      <p class="page-hero__sub" data-reveal>
+        Identité visuelle, branding, édition et direction artistique.
+        Clique sur un projet pour ouvrir sa galerie.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:clamp(1rem,3vw,2rem)">
+    <div class="container">
+      <div class="section-head subcat">
+        <div>
+          <div class="section-index" data-reveal>01 — Catégorie</div>
+          <h2 class="section-title" data-reveal>Identité visuelle &amp; Branding</h2>
+        </div>
+      </div>
+      <div class="work__grid">
+        <article class="project" data-reveal data-cursor
+          data-folder="assets/img/graphisme/p08"
+          data-imgs="cover.jpg,site.jpg,01.png,02.jpg,03.jpg,04.jpg,05.png,06.png"
+          data-title="ARA Massoterapia"
+          data-cat="Identité visuelle · Print"
+          data-desc="Identité visuelle complète et déclinaisons print pour un studio de bien-être et de massothérapie : logotype, charte graphique, flyer, carte de visite, carte cadeau, fiche de prix et vitrophanie."
+          data-tags="Branding,Charte,Print" data-web="https://ara-massoterapia.com" data-weblabel="Voir le site">
+          <div class="project__thumb">
+            <span class="project__num">01</span>
+            <span class="project__web-tag">Site web</span>
+            <img class="project__img" src="assets/img/graphisme/p08/cover.jpg" alt="ARA Massoterapia" loading="lazy">
+            <div class="project__hover"><span>Voir le projet ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">ARA Massoterapia</h3>
+            <span class="project__cat">Identité visuelle · Print</span>
+          </div>
+        </article>
+
+        <article class="project" data-reveal data-cursor
+          data-folder="assets/img/graphisme/p10"
+          data-imgs="cover.jpg,site.jpg,01.png,02.jpg,03.jpg,04.jpg,05.png"
+          data-title="Last Cobble"
+          data-cat="Identité visuelle · Print"
+          data-desc="Identité d&#x27;une marque de séjours cyclistes haut de gamme inspirée des classiques du Nord (Paris-Roubaix, Tour des Flandres). Logotype aux pavés stylisés, charte graphique et livrables : bannières, carte de visite et pictogrammes réseaux."
+          data-tags="Branding,Charte,Print" data-web="https://lastcobble.com" data-weblabel="Voir le site">
+          <div class="project__thumb">
+            <span class="project__num">02</span>
+            <span class="project__web-tag">Site web</span>
+            <img class="project__img" src="assets/img/graphisme/p10/cover.jpg" alt="Last Cobble" loading="lazy">
+            <div class="project__hover"><span>Voir le projet ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Last Cobble</h3>
+            <span class="project__cat">Identité visuelle · Print</span>
+          </div>
+        </article>
+
+        <article class="project" data-reveal data-cursor
+          data-folder="assets/img/graphisme/p07"
+          data-imgs="cover.jpg,site.jpg,01.png,02.png,03.png,04.jpg"
+          data-title="NexyWeb"
+          data-cat="Identité de marque · Rebranding"
+          data-desc="Refonte complète de l&#x27;identité de l&#x27;agence web : passage de OnWebDesign à NexyWeb. Nouveau logotype (versions horizontale, carrée, icône) sur fonds clair et sombre, avec l&#x27;ancien logo OWD en regard pour l&#x27;avant/après."
+          data-tags="Rebranding,Logo,Identité" data-web="https://nexyweb.com" data-weblabel="Voir le site">
+          <div class="project__thumb">
+            <span class="project__num">03</span>
+            <span class="project__web-tag">Site web</span>
+            <img class="project__img" src="assets/img/graphisme/p07/cover.jpg" alt="NexyWeb" loading="lazy">
+            <div class="project__hover"><span>Voir le projet ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">NexyWeb</h3>
+            <span class="project__cat">Identité de marque · Rebranding</span>
+          </div>
+        </article>
+
+        <article class="project" data-reveal data-cursor
+          data-folder="assets/img/graphisme/p09"
+          data-imgs="cover.jpg,site.jpg,01.jpg,02.png,03.png,04.png"
+          data-title="Immogen"
+          data-cat="Identité visuelle"
+          data-desc="Identité d&#x27;une marque immobilière : logotype sur fonds clair et sombre, icône 3D et effets de lueur pour un univers moderne et premium."
+          data-tags="Logo,Identité,3D" data-web="https://immogen.fr" data-weblabel="Voir le site">
+          <div class="project__thumb">
+            <span class="project__num">04</span>
+            <span class="project__web-tag">Site web</span>
+            <img class="project__img" src="assets/img/graphisme/p09/cover.jpg" alt="Immogen" loading="lazy">
+            <div class="project__hover"><span>Voir le projet ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Immogen</h3>
+            <span class="project__cat">Identité visuelle</span>
+          </div>
+        </article>
+
+        <article class="project" data-reveal data-cursor
+          data-folder="assets/img/graphisme/p02"
+          data-imgs="cover.jpg,01.jpg,02.jpg,03.jpg,04.jpg"
+          data-title="Ensemble Scolaire Notre Dame"
+          data-cat="Identité visuelle"
+          data-desc="Création du logo et de l&#x27;identité d&#x27;un ensemble scolaire européen lillois (collège, lycée, école). Un blason marial moderne en bleu, or et blanc incarnant spiritualité, excellence et unité, décliné pour chaque établissement."
+          data-tags="Logo,Branding,Déclinaisons">
+          <div class="project__thumb">
+            <span class="project__num">05</span>
+            
+            <img class="project__img" src="assets/img/graphisme/p02/cover.jpg" alt="Ensemble Scolaire Notre Dame" loading="lazy">
+            <div class="project__hover"><span>Voir le projet ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Ensemble Scolaire Notre Dame</h3>
+            <span class="project__cat">Identité visuelle</span>
+          </div>
+        </article>
+
+        <article class="project" data-reveal data-cursor
+          data-folder="assets/img/graphisme/p06"
+          data-imgs="cover.jpg,01.jpg,02.jpg,03.jpg"
+          data-title="Villenvert"
+          data-cat="Identité visuelle"
+          data-desc="Identité d&#x27;une association qui réinvente la ville avec la nature (micro-forêts urbaines). Logo manuscrit chaleureux et vert vif symbolisant nature et espoir, décliné sur affiches, flyers, web et réseaux sociaux."
+          data-tags="Logo,Affiche,Communication">
+          <div class="project__thumb">
+            <span class="project__num">06</span>
+            
+            <img class="project__img" src="assets/img/graphisme/p06/cover.jpg" alt="Villenvert" loading="lazy">
+            <div class="project__hover"><span>Voir le projet ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Villenvert</h3>
+            <span class="project__cat">Identité visuelle</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head subcat">
+        <div>
+          <div class="section-index" data-reveal>02 — Catégorie</div>
+          <h2 class="section-title" data-reveal>Édition &amp; Print</h2>
+        </div>
+      </div>
+      <div class="work__grid">
+        <article class="project" data-reveal data-cursor
+          data-folder="assets/img/graphisme/p05"
+          data-imgs="cover.jpg,01.jpg,02.jpg,03.jpg,04.jpg,05.jpg"
+          data-title="Magazine Typographique"
+          data-cat="Édition · Typographie"
+          data-desc="Magazine typographique expérimental en hommage à David Carson et au magazine Ray Gun. Mise en page libre, instinctive et radicale, où l&#x27;émotion et l&#x27;impact visuel priment sur la lisibilité."
+          data-tags="Mise en page,Typographie,Print">
+          <div class="project__thumb">
+            <span class="project__num">01</span>
+            
+            <img class="project__img" src="assets/img/graphisme/p05/cover.jpg" alt="Magazine Typographique" loading="lazy">
+            <div class="project__hover"><span>Voir le projet ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Magazine Typographique</h3>
+            <span class="project__cat">Édition · Typographie</span>
+          </div>
+        </article>
+
+        <article class="project" data-reveal data-cursor
+          data-folder="assets/img/graphisme/p04"
+          data-imgs="cover.jpg,01.png,02.png,03.jpg"
+          data-title="Le Roman Épique"
+          data-cat="Édition · Couverture"
+          data-desc="Direction artistique et couverture d&#x27;un roman épique : univers visuel sombre et héroïque, scènes 3D et mises en situation du livre."
+          data-tags="Édition,Couverture,3D">
+          <div class="project__thumb">
+            <span class="project__num">02</span>
+            
+            <img class="project__img" src="assets/img/graphisme/p04/cover.jpg" alt="Le Roman Épique" loading="lazy">
+            <div class="project__hover"><span>Voir le projet ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Le Roman Épique</h3>
+            <span class="project__cat">Édition · Couverture</span>
+          </div>
+        </article>
+
+        <article class="project" data-reveal data-cursor
+          data-folder="assets/img/graphisme/p03"
+          data-imgs="cover.jpg,01.jpg,02.png,03.jpg,04.jpg"
+          data-title="Packaging Céréales"
+          data-cat="Packaging · Édition"
+          data-desc="Conception d&#x27;un packaging de céréales pour les 3-6 ans : création d&#x27;une mascotte, d&#x27;un univers ludique et d&#x27;un système d&#x27;emballage (étui + sachet), avec mises en situation 3D."
+          data-tags="Packaging,Illustration,3D">
+          <div class="project__thumb">
+            <span class="project__num">03</span>
+            
+            <img class="project__img" src="assets/img/graphisme/p03/cover.jpg" alt="Packaging Céréales" loading="lazy">
+            <div class="project__hover"><span>Voir le projet ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Packaging Céréales</h3>
+            <span class="project__cat">Packaging · Édition</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head subcat">
+        <div>
+          <div class="section-index" data-reveal>03 — Catégorie</div>
+          <h2 class="section-title" data-reveal>Direction artistique &amp; Scénographie</h2>
+        </div>
+      </div>
+      <div class="work__grid">
+        <article class="project" data-reveal data-cursor
+          data-folder="assets/img/graphisme/p01"
+          data-imgs="video.mp4,cover.jpg,01.jpg,02.jpg,03.jpg"
+          data-title="Amusez-vous bien"
+          data-cat="Scénographie · Exposition"
+          data-desc="Conception d&#x27;une salle d&#x27;exposition dédiée à l&#x27;art naïf pour le musée La Piscine. Un parcours coloré, joyeux et accessible inspiré de Rousseau, Séraphine de Senlis et Grandma Moses : couleurs vives, formes simples et scénographie immersive. La vidéo présente la visite 3D de l&#x27;espace."
+          data-tags="Scénographie,Direction artistique,3D">
+          <div class="project__thumb">
+            <span class="project__num">01</span>
+            
+            <img class="project__img" src="assets/img/graphisme/p01/cover.jpg" alt="Amusez-vous bien" loading="lazy">
+            <div class="project__hover"><span>Voir le projet ↗</span></div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__name">Amusez-vous bien</h3>
+            <span class="project__cat">Scénographie · Exposition</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <div class="cta__small" data-reveal>Un projet graphique ?</div>
+      <h2 class="cta__title" data-reveal>On en parle ?</h2>
+      <a href="contact.html" class="btn" data-reveal data-cursor>Me contacter <span class="arrow">→</span></a>
+    </div>
+  </section>
+
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <a href="mailto:Corentin.steppe59@gmail.com">Corentin.steppe59@gmail.com</a>
+          <p>Tourcoing, France</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <a href="graphisme.html">Graphisme</a>
+          <a href="web-design.html">Web Design</a>
+          <a href="index.html#about">À propos</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer__col">
+          <h4>Réseaux</h4>
+          <a href="#" target="_blank" rel="noopener">Behance</a>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <div class="footer__col">
+          <h4>Disponibilité</h4>
+          <p class="footer__avail"><span class="dot"></span> Ouvert aux projets</p>
+          <p>Graphiste &amp; Web Designer · OnWebDesign</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> Corentin Steppe — Tous droits réservés</span>
+        <a href="#" class="to-top" id="toTop" data-cursor>Haut de page ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb__close" id="lbClose" aria-label="Fermer">✕</button>
+    <div class="lb__stage">
+      <button class="lb__nav lb__prev" id="lbPrev" aria-label="Précédent">‹</button>
+      <img class="lb__img" id="lbImg" alt="">
+      <video class="lb__img" id="lbVideo" controls playsinline style="display:none"></video>
+      <button class="lb__nav lb__next" id="lbNext" aria-label="Suivant">›</button>
+    </div>
+    <aside class="lb__panel">
+      <div class="lb__count" id="lbCount"></div>
+      <h3 class="lb__title" id="lbTitle"></h3>
+      <div class="lb__cat" id="lbCat"></div>
+      <p class="lb__desc" id="lbDesc"></p>
+      <div class="lb__tags" id="lbTags"></div>
+      <a class="lb__web" id="lbWeb" target="_blank" rel="noopener" hidden></a>
+      <div class="lb__thumbs" id="lbThumbs"></div>
+    </aside>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
