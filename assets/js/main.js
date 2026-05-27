@@ -114,20 +114,19 @@
   /* ---------- Hero : monogramme interactif (souris + scroll + rotation) ---------- */
   const watermark = $("#watermark");
   if (watermark && !reduceMotion) {
-    let mxN = 0, myN = 0, spin = 0;
+    let mxN = 0, myN = 0;
     window.addEventListener("mousemove", (e) => {
       mxN = e.clientX / window.innerWidth - 0.5;
       myN = e.clientY / window.innerHeight - 0.5;
     });
     const renderMark = () => {
-      spin += 0.05;
       const sy = window.scrollY;
       const tx = mxN * 50;
       const ty = myN * 50 + sy * 0.12;
       watermark.style.transform =
         `translate(${tx}px, calc(-50% + ${ty}px)) ` +
         `rotateX(${-myN * 14}deg) rotateY(${mxN * 14}deg) ` +
-        `rotate(${spin + sy * 0.03}deg)`;
+        `rotate(90deg)`;                       // orientation horizontale figée
       requestAnimationFrame(renderMark);
     };
     renderMark();
