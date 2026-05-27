@@ -125,8 +125,7 @@
       const ty = myN * 50 + sy * 0.12;
       watermark.style.transform =
         `translate(${tx}px, calc(-50% + ${ty}px)) ` +
-        `rotateX(${-myN * 14}deg) rotateY(${mxN * 14}deg) ` +
-        `rotate(90deg)`;                       // orientation horizontale figée
+        `rotateX(${-myN * 14}deg) rotateY(${mxN * 14}deg)`;  // orientation d'origine (comme le logo du menu)
       requestAnimationFrame(renderMark);
     };
     renderMark();

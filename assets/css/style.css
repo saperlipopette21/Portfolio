@@ -283,7 +283,7 @@ ul { list-style: none; }
   position: absolute;
   right: -2%;
   top: 50%;
-  transform: translateY(-50%) rotate(90deg);
+  transform: translateY(-50%);
   width: min(56vw, 700px);
   aspect-ratio: 1.14 / 1;
   background: url("../img/CSmonog.png") center / contain no-repeat;
